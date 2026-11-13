@@ -37,6 +37,7 @@ window.ICELERA_CONFIG = {
     "Marcus Vinicius Lima Damaceno",
     "Paulo Gabriel Marques da Cunha de Souza",
     "Roberto Alexandre Rodrigues Barboza",
-    "Gregory Rodrigues Novaes"
+    "Gregory Rodrigues Novaes",
+    "Samyra Alves de Oliveira"
   ]
 };
