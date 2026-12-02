@@ -5,10 +5,24 @@ window.ICELERA_CONFIG = {
   TRAINING_TITLE: "Treinamento de Utilização do Software de Polissonografia",
   BRAND: "iCelera",
 
-  EQUIPMENTS: ["Nano Poli", "Nano EEG", "Apneia Care"],
+  EQUIPMENTS: ["Nano Poli", "Nano EEG", "Nano 64", "Nano 52", "Apneia Care"],
 
   SYLLABUS_BY_EQUIPMENT: {
     "Nano Poli": [
+      "Montagem do sistema 10-20;",
+      "Preparação do paciente;",
+      "Posicionamento dos sensores;",
+      "Utilização do software;",
+      "Limpeza dos eletrodos."
+    ],
+    "Nano 64": [
+      "Montagem do sistema 10-20;",
+      "Preparação do paciente;",
+      "Posicionamento dos sensores;",
+      "Utilização do software;",
+      "Limpeza dos eletrodos."
+    ],
+    "Nano 52": [
       "Montagem do sistema 10-20;",
       "Preparação do paciente;",
       "Posicionamento dos sensores;",
@@ -40,4 +54,4 @@ window.ICELERA_CONFIG = {
     "Gregory Rodrigues Novaes",
     "Samyra Alves de Oliveira"
   ]
-};
+};  

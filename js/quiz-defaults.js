@@ -176,7 +176,10 @@
       ]
     }
   };
-
+  // Nano 64 e Nano 52 usam o mesmo conteúdo programático (e, portanto, as mesmas perguntas) do Nano Poli.
+  // Para ter perguntas próprias, troque estas linhas por uma lista de perguntas como a do "Nano Poli".
+  QUIZ_DEFAULTS.byEquipment["Nano 64"] = QUIZ_DEFAULTS.byEquipment["Nano Poli"];
+  QUIZ_DEFAULTS.byEquipment["Nano 52"] = QUIZ_DEFAULTS.byEquipment["Nano Poli"];
   if (typeof module !== "undefined" && module.exports) module.exports = QUIZ_DEFAULTS;
   else root.ICELERA_QUIZ_DEFAULTS = QUIZ_DEFAULTS;
 })(typeof window !== "undefined" ? window : globalThis);
